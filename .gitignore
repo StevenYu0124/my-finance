@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Personal financial statements (never commit)
+tiger-statements/

@@ -1,0 +1,31 @@
+[project]
+name = "pdf-extractor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pdfplumber>=0.11.9",
+]
+
+[project.scripts]
+pdf-extractor = "main:main"
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "pytest-cov>=7.1.0",
+]
+
+[tool.setuptools]
+py-modules = ["main", "tiger_extractor"]
+
+[tool.coverage.run]
+omit = ["tests/*"]
